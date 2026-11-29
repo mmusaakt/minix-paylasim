@@ -1,17 +1,17 @@
 {
- "guncelleme": "2026-11-29T04:35+03:00",
+ "guncelleme": "2026-11-29T23:35+03:00",
  "hesap": {
   "instagram": {
-   "followers_count": 255,
-   "media_count": 66,
+   "followers_count": 252,
+   "media_count": 69,
    "username": "minixanima"
   },
   "youtube": {
-   "abone": 187,
+   "abone": 194,
    "ad": "minix",
    "id": "UCWN6goWFgZtKJblrjBxnfpg",
-   "toplam_izlenme": 583843,
-   "video_sayisi": 65
+   "toplam_izlenme": 616413,
+   "video_sayisi": 67
   }
  },
  "instagram_elle": {
@@ -61,17 +61,17 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 8106,
-    "ig_reels_video_view_total_time": 14615457,
+    "ig_reels_avg_watch_time": 8094,
+    "ig_reels_video_view_total_time": 14643447,
     "like_count": 43,
     "likes": 43,
     "permalink": "https://www.instagram.com/reel/DfFkkirqkG5/",
-    "reach": 1753,
+    "reach": 1760,
     "saved": 8,
     "shares": 4,
     "timestamp": "2026-10-29T17:44:15+0000",
     "total_interactions": 59,
-    "views": 2325
+    "views": 2331
    },
    "zaman": "2026-10-29T17:44:15+0000"
   },
@@ -381,17 +381,17 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 7586,
-    "ig_reels_video_view_total_time": 47364765,
-    "like_count": 112,
-    "likes": 112,
+    "ig_reels_avg_watch_time": 7585,
+    "ig_reels_video_view_total_time": 47401244,
+    "like_count": 113,
+    "likes": 113,
     "permalink": "https://www.instagram.com/reel/DfSPqKKuLeF/",
-    "reach": 6289,
+    "reach": 6295,
     "saved": 77,
     "shares": 27,
     "timestamp": "2026-11-03T15:52:06+0000",
-    "total_interactions": 227,
-    "views": 7880
+    "total_interactions": 228,
+    "views": 7886
    },
    "zaman": "2026-11-03T15:52:06+0000"
   },
@@ -402,16 +402,16 @@
     "comments": 0,
     "comments_count": 0,
     "ig_reels_avg_watch_time": 10200,
-    "ig_reels_video_view_total_time": 204169529,
+    "ig_reels_video_view_total_time": 204313909,
     "like_count": 81,
     "likes": 81,
     "permalink": "https://www.instagram.com/reel/DfILxfsK0p5/",
-    "reach": 20175,
+    "reach": 20187,
     "saved": 20,
     "shares": 7,
     "timestamp": "2026-10-30T18:05:10+0000",
     "total_interactions": 110,
-    "views": 28671
+    "views": 28695
    },
    "zaman": "2026-10-30T18:05:10+0000"
   },
@@ -421,17 +421,17 @@
    "instagram": {
     "comments": 10,
     "comments_count": 10,
-    "ig_reels_avg_watch_time": 8362,
-    "ig_reels_video_view_total_time": 342382705,
-    "like_count": 1567,
-    "likes": 1567,
+    "ig_reels_avg_watch_time": 8361,
+    "ig_reels_video_view_total_time": 342843866,
+    "like_count": 1568,
+    "likes": 1568,
     "permalink": "https://www.instagram.com/reel/DfB18NpKH9u/",
     "reach": 40193,
-    "saved": 824,
+    "saved": 823,
     "shares": 504,
     "timestamp": "2026-10-28T06:58:57+0000",
     "total_interactions": 3010,
-    "views": 53737
+    "views": 53823
    },
    "zaman": "2026-10-28T06:58:57+0000"
   },
@@ -498,15 +498,15 @@
    "saat": "20:00",
    "youtube": {
     "averageViewDuration": 13,
-    "averageViewPercentage": 90.11,
+    "averageViewPercentage": 90.23,
     "commentCount": 2,
     "estimatedMinutesWatched": 165,
-    "likeCount": 15,
+    "likeCount": 16,
     "likes": 15,
     "shares": 0,
     "subscribersGained": 1,
-    "viewCount": 1455,
-    "views": 1451
+    "viewCount": 1458,
+    "views": 1453
    }
   },
   "2026-11-09-1230": {
@@ -530,15 +530,15 @@
    "saat": "12:30",
    "youtube": {
     "averageViewDuration": 14,
-    "averageViewPercentage": 95.48,
+    "averageViewPercentage": 95.54,
     "commentCount": 0,
     "estimatedMinutesWatched": 189,
     "likeCount": 22,
     "likes": 22,
     "shares": 0,
     "subscribersGained": 1,
-    "viewCount": 1564,
-    "views": 1560
+    "viewCount": 1567,
+    "views": 1562
    }
   },
   "2026-11-09-1600": {
@@ -547,15 +547,15 @@
    "saat": "16:00",
    "youtube": {
     "averageViewDuration": 14,
-    "averageViewPercentage": 94.59,
+    "averageViewPercentage": 94.56,
     "commentCount": 0,
     "estimatedMinutesWatched": 615,
     "likeCount": 54,
     "likes": 54,
     "shares": 2,
     "subscribersGained": 2,
-    "viewCount": 5195,
-    "views": 5190
+    "viewCount": 5199,
+    "views": 5192
    }
   },
   "2026-11-09-2000": {
@@ -579,15 +579,15 @@
    "saat": "20:00",
    "youtube": {
     "averageViewDuration": 13,
-    "averageViewPercentage": 89.59,
+    "averageViewPercentage": 88.88,
     "commentCount": 0,
     "estimatedMinutesWatched": 16,
     "likeCount": 1,
     "likes": 1,
     "shares": 0,
     "subscribersGained": 0,
-    "viewCount": 116,
-    "views": 113
+    "viewCount": 117,
+    "views": 115
    }
   },
   "2026-11-10-1230": {
@@ -595,31 +595,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 7223,
-    "ig_reels_video_view_total_time": 39999041,
+    "ig_reels_avg_watch_time": 7222,
+    "ig_reels_video_view_total_time": 40000664,
     "like_count": 83,
     "likes": 83,
     "permalink": "https://www.instagram.com/reel/DfjoY-bCi2F/",
-    "reach": 5564,
+    "reach": 5565,
     "saved": 72,
     "shares": 28,
     "timestamp": "2026-11-10T09:54:53+0000",
     "total_interactions": 188,
-    "views": 6733
+    "views": 6735
    },
    "konu": "Zihin",
    "saat": "12:30",
    "youtube": {
     "averageViewDuration": 13,
-    "averageViewPercentage": 92.71,
+    "averageViewPercentage": 92.7,
     "commentCount": 0,
-    "estimatedMinutesWatched": 205,
+    "estimatedMinutesWatched": 206,
     "likeCount": 27,
     "likes": 27,
     "shares": 0,
     "subscribersGained": 2,
-    "viewCount": 1715,
-    "views": 1711
+    "viewCount": 1718,
+    "views": 1714
    }
   },
   "2026-11-10-1600": {
@@ -628,15 +628,15 @@
    "saat": "16:00",
    "youtube": {
     "averageViewDuration": 15,
-    "averageViewPercentage": 101.14000000000001,
+    "averageViewPercentage": 101.15,
     "commentCount": 3,
-    "estimatedMinutesWatched": 3716,
+    "estimatedMinutesWatched": 3717,
     "likeCount": 82,
     "likes": 82,
     "shares": 3,
     "subscribersGained": 8,
-    "viewCount": 30265,
-    "views": 30259
+    "viewCount": 30268,
+    "views": 30263
    }
   },
   "2026-11-10-2000": {
@@ -660,15 +660,15 @@
    "saat": "20:00",
    "youtube": {
     "averageViewDuration": 16,
-    "averageViewPercentage": 110.45,
+    "averageViewPercentage": 110.46000000000001,
     "commentCount": 2,
     "estimatedMinutesWatched": 192,
     "likeCount": 7,
     "likes": 7,
     "shares": 0,
     "subscribersGained": 2,
-    "viewCount": 1673,
-    "views": 1666
+    "viewCount": 1675,
+    "views": 1671
    }
   },
   "2026-11-11-1230": {
@@ -677,30 +677,30 @@
     "comments": 1,
     "comments_count": 1,
     "ig_reels_avg_watch_time": 11533,
-    "ig_reels_video_view_total_time": 301930313,
-    "like_count": 85,
-    "likes": 85,
+    "ig_reels_video_view_total_time": 302106543,
+    "like_count": 86,
+    "likes": 86,
     "permalink": "https://www.instagram.com/reel/DfmMT5iDCuX/",
-    "reach": 26024,
-    "saved": 11,
+    "reach": 26045,
+    "saved": 12,
     "shares": 20,
     "timestamp": "2026-11-11T09:47:10+0000",
-    "total_interactions": 117,
-    "views": 41149
+    "total_interactions": 119,
+    "views": 41175
    },
    "konu": "İlişkiler",
    "saat": "12:30",
    "youtube": {
     "averageViewDuration": 14,
-    "averageViewPercentage": 99.67,
+    "averageViewPercentage": 99.66,
     "commentCount": 0,
     "estimatedMinutesWatched": 536,
     "likeCount": 16,
     "likes": 16,
     "shares": 0,
     "subscribersGained": 1,
-    "viewCount": 4473,
-    "views": 4468
+    "viewCount": 4475,
+    "views": 4472
    }
   },
   "2026-11-11-1600": {
@@ -709,15 +709,15 @@
    "saat": "16:00",
    "youtube": {
     "averageViewDuration": 14,
-    "averageViewPercentage": 93.44,
+    "averageViewPercentage": 93.45,
     "commentCount": 1,
     "estimatedMinutesWatched": 524,
     "likeCount": 23,
     "likes": 23,
     "shares": 1,
     "subscribersGained": 3,
-    "viewCount": 4603,
-    "views": 4598
+    "viewCount": 4605,
+    "views": 4602
    }
   },
   "2026-11-11-2000": {
@@ -741,15 +741,15 @@
    "saat": "20:00",
    "youtube": {
     "averageViewDuration": 15,
-    "averageViewPercentage": 102.71,
+    "averageViewPercentage": 102.70000000000002,
     "commentCount": 2,
     "estimatedMinutesWatched": 375,
     "likeCount": 14,
     "likes": 14,
     "shares": 1,
     "subscribersGained": 6,
-    "viewCount": 2863,
-    "views": 2859
+    "viewCount": 2865,
+    "views": 2862
    }
   },
   "2026-11-11-2230": {
@@ -758,15 +758,15 @@
    "saat": "22:30",
    "youtube": {
     "averageViewDuration": 18,
-    "averageViewPercentage": 120.5,
+    "averageViewPercentage": 120.48,
     "commentCount": 0,
-    "estimatedMinutesWatched": 262,
+    "estimatedMinutesWatched": 263,
     "likeCount": 21,
     "likes": 21,
     "shares": 0,
     "subscribersGained": 1,
-    "viewCount": 1735,
-    "views": 1731
+    "viewCount": 1736,
+    "views": 1734
    }
   },
   "2026-11-12-1230": {
@@ -790,15 +790,15 @@
    "saat": "12:30",
    "youtube": {
     "averageViewDuration": 17,
-    "averageViewPercentage": 117.19,
+    "averageViewPercentage": 117.19999999999999,
     "commentCount": 1,
-    "estimatedMinutesWatched": 430,
+    "estimatedMinutesWatched": 431,
     "likeCount": 39,
     "likes": 38,
     "shares": 2,
     "subscribersGained": 3,
-    "viewCount": 2923,
-    "views": 2917
+    "viewCount": 2926,
+    "views": 2920
    }
   },
   "2026-11-12-2000": {
@@ -822,15 +822,15 @@
    "saat": "20:00",
    "youtube": {
     "averageViewDuration": 15,
-    "averageViewPercentage": 100.56,
+    "averageViewPercentage": 100.58,
     "commentCount": 0,
-    "estimatedMinutesWatched": 926,
+    "estimatedMinutesWatched": 927,
     "likeCount": 37,
     "likes": 37,
     "shares": 0,
     "subscribersGained": 1,
-    "viewCount": 6878,
-    "views": 6870
+    "viewCount": 6879,
+    "views": 6875
    }
   },
   "2026-11-12-2230": {
@@ -846,8 +846,8 @@
     "likes": 26,
     "shares": 2,
     "subscribersGained": 4,
-    "viewCount": 11264,
-    "views": 11259
+    "viewCount": 11265,
+    "views": 11262
    }
   },
   "2026-11-13-2000": {
@@ -871,15 +871,15 @@
    "saat": "20:00",
    "youtube": {
     "averageViewDuration": 12,
-    "averageViewPercentage": 82.7,
+    "averageViewPercentage": 82.75,
     "commentCount": 1,
     "estimatedMinutesWatched": 255,
     "likeCount": 13,
     "likes": 13,
     "shares": 2,
     "subscribersGained": 1,
-    "viewCount": 2272,
-    "views": 2267
+    "viewCount": 2273,
+    "views": 2270
    }
   },
   "2026-11-13-2230": {
@@ -888,15 +888,15 @@
    "saat": "22:30",
    "youtube": {
     "averageViewDuration": 14,
-    "averageViewPercentage": 96.92,
+    "averageViewPercentage": 96.9,
     "commentCount": 0,
     "estimatedMinutesWatched": 367,
     "likeCount": 29,
     "likes": 29,
     "shares": 0,
     "subscribersGained": 1,
-    "viewCount": 2676,
-    "views": 2670
+    "viewCount": 2677,
+    "views": 2673
    }
   },
   "2026-11-14-1230": {
@@ -904,31 +904,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 7862,
-    "ig_reels_video_view_total_time": 12044717,
+    "ig_reels_avg_watch_time": 7856,
+    "ig_reels_video_view_total_time": 12060322,
     "like_count": 20,
     "likes": 20,
     "permalink": "https://www.instagram.com/reel/Dft3shtAlfF/",
-    "reach": 1501,
+    "reach": 1503,
     "saved": 2,
     "shares": 3,
     "timestamp": "2026-11-14T09:30:03+0000",
     "total_interactions": 26,
-    "views": 1851
+    "views": 1855
    },
    "konu": "İlişkiler",
    "saat": "12:30",
    "youtube": {
     "averageViewDuration": 16,
-    "averageViewPercentage": 111.74,
+    "averageViewPercentage": 111.75,
     "commentCount": 5,
-    "estimatedMinutesWatched": 3293,
+    "estimatedMinutesWatched": 3294,
     "likeCount": 213,
     "likes": 213,
     "shares": 16,
     "subscribersGained": 13,
-    "viewCount": 20829,
-    "views": 20819
+    "viewCount": 20831,
+    "views": 20825
    }
   },
   "2026-11-14-1600": {
@@ -937,15 +937,15 @@
    "saat": "16:00",
    "youtube": {
     "averageViewDuration": 15,
-    "averageViewPercentage": 104.3,
+    "averageViewPercentage": 104.36000000000001,
     "commentCount": 0,
-    "estimatedMinutesWatched": 810,
+    "estimatedMinutesWatched": 811,
     "likeCount": 56,
     "likes": 56,
     "shares": 0,
     "subscribersGained": 1,
-    "viewCount": 5820,
-    "views": 5815
+    "viewCount": 5821,
+    "views": 5819
    }
   },
   "2026-11-14-2000": {
@@ -969,15 +969,15 @@
    "saat": "20:00",
    "youtube": {
     "averageViewDuration": 14,
-    "averageViewPercentage": 94.81,
+    "averageViewPercentage": 94.83,
     "commentCount": 0,
-    "estimatedMinutesWatched": 671,
+    "estimatedMinutesWatched": 672,
     "likeCount": 25,
     "likes": 25,
     "shares": 0,
     "subscribersGained": 3,
-    "viewCount": 5410,
-    "views": 5402
+    "viewCount": 5412,
+    "views": 5406
    }
   },
   "2026-11-14-2230": {
@@ -986,15 +986,15 @@
    "saat": "22:30",
    "youtube": {
     "averageViewDuration": 14,
-    "averageViewPercentage": 94.25,
+    "averageViewPercentage": 94.21,
     "commentCount": 3,
     "estimatedMinutesWatched": 247,
     "likeCount": 34,
     "likes": 34,
     "shares": 1,
     "subscribersGained": 0,
-    "viewCount": 1988,
-    "views": 1981
+    "viewCount": 1989,
+    "views": 1984
    }
   },
   "2026-11-15-1230": {
@@ -1002,17 +1002,17 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 9910,
-    "ig_reels_video_view_total_time": 18402893,
+    "ig_reels_avg_watch_time": 9908,
+    "ig_reels_video_view_total_time": 18440218,
     "like_count": 6,
     "likes": 6,
     "permalink": "https://www.instagram.com/reel/DfwcfImlK-U/",
-    "reach": 1853,
+    "reach": 1857,
     "saved": 0,
     "shares": 1,
     "timestamp": "2026-11-15T09:30:01+0000",
     "total_interactions": 8,
-    "views": 2849
+    "views": 2858
    },
    "konu": "İş",
    "saat": "12:30",
@@ -1020,13 +1020,13 @@
     "averageViewDuration": 17,
     "averageViewPercentage": 116.49000000000001,
     "commentCount": 1,
-    "estimatedMinutesWatched": 4084,
+    "estimatedMinutesWatched": 4085,
     "likeCount": 233,
     "likes": 233,
     "shares": 5,
     "subscribersGained": 18,
-    "viewCount": 29096,
-    "views": 29087
+    "viewCount": 29102,
+    "views": 29094
    }
   },
   "2026-11-15-1600": {
@@ -1035,15 +1035,15 @@
    "saat": "16:00",
    "youtube": {
     "averageViewDuration": 13,
-    "averageViewPercentage": 90.59,
+    "averageViewPercentage": 90.52,
     "commentCount": 0,
     "estimatedMinutesWatched": 171,
     "likeCount": 18,
     "likes": 18,
     "shares": 0,
     "subscribersGained": 2,
-    "viewCount": 1714,
-    "views": 1710
+    "viewCount": 1716,
+    "views": 1712
    }
   },
   "2026-11-15-1800": {
@@ -1051,31 +1051,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 10728,
-    "ig_reels_video_view_total_time": 71449241,
-    "like_count": 99,
-    "likes": 99,
+    "ig_reels_avg_watch_time": 10736,
+    "ig_reels_video_view_total_time": 71926643,
+    "like_count": 101,
+    "likes": 101,
     "permalink": "https://www.instagram.com/reel/DfxCSUzFRfG/",
-    "reach": 6741,
+    "reach": 6780,
     "saved": 26,
-    "shares": 12,
+    "shares": 13,
     "timestamp": "2026-11-15T15:00:02+0000",
-    "total_interactions": 143,
-    "views": 10442
+    "total_interactions": 147,
+    "views": 10519
    },
    "konu": "Aşk",
    "saat": "18:00",
    "youtube": {
     "averageViewDuration": 15,
-    "averageViewPercentage": 105.36000000000001,
+    "averageViewPercentage": 105.37999999999998,
     "commentCount": 4,
     "estimatedMinutesWatched": 724,
     "likeCount": 24,
     "likes": 24,
     "shares": 0,
     "subscribersGained": 2,
-    "viewCount": 5449,
-    "views": 5443
+    "viewCount": 5452,
+    "views": 5446
    }
   },
   "2026-11-15-2230": {
@@ -1084,15 +1084,15 @@
    "saat": "22:30",
    "youtube": {
     "averageViewDuration": 13,
-    "averageViewPercentage": 89.12,
+    "averageViewPercentage": 89.13,
     "commentCount": 0,
-    "estimatedMinutesWatched": 444,
+    "estimatedMinutesWatched": 445,
     "likeCount": 22,
     "likes": 22,
     "shares": 0,
     "subscribersGained": 3,
-    "viewCount": 3466,
-    "views": 3462
+    "viewCount": 3467,
+    "views": 3465
    }
   },
   "2026-11-16-1230": {
@@ -1100,31 +1100,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 9376,
-    "ig_reels_video_view_total_time": 12554481,
+    "ig_reels_avg_watch_time": 9364,
+    "ig_reels_video_view_total_time": 12557378,
     "like_count": 11,
     "likes": 11,
     "permalink": "https://www.instagram.com/reel/DfzBSfeFbhK/",
-    "reach": 1297,
+    "reach": 1301,
     "saved": 0,
     "shares": 2,
     "timestamp": "2026-11-16T09:30:03+0000",
     "total_interactions": 14,
-    "views": 1857
+    "views": 1861
    },
    "konu": "Zihin",
    "saat": "12:30",
    "youtube": {
     "averageViewDuration": 16,
-    "averageViewPercentage": 107.13999999999999,
+    "averageViewPercentage": 107.08,
     "commentCount": 2,
-    "estimatedMinutesWatched": 1974,
+    "estimatedMinutesWatched": 1982,
     "likeCount": 40,
     "likes": 40,
     "shares": 2,
     "subscribersGained": 4,
-    "viewCount": 13944,
-    "views": 13847
+    "viewCount": 13970,
+    "views": 13902
    }
   },
   "2026-11-16-1600": {
@@ -1133,15 +1133,15 @@
    "saat": "16:00",
    "youtube": {
     "averageViewDuration": 14,
-    "averageViewPercentage": 97,
+    "averageViewPercentage": 97.02,
     "commentCount": 0,
-    "estimatedMinutesWatched": 535,
+    "estimatedMinutesWatched": 536,
     "likeCount": 25,
     "likes": 25,
     "shares": 0,
     "subscribersGained": 3,
-    "viewCount": 4319,
-    "views": 4315
+    "viewCount": 4320,
+    "views": 4318
    }
   },
   "2026-11-16-1800": {
@@ -1150,30 +1150,30 @@
     "comments": 1,
     "comments_count": 1,
     "ig_reels_avg_watch_time": 9977,
-    "ig_reels_video_view_total_time": 208681167,
+    "ig_reels_video_view_total_time": 208729165,
     "like_count": 161,
     "likes": 161,
     "permalink": "https://www.instagram.com/reel/DfznC9ZG4uM/",
-    "reach": 21155,
+    "reach": 21161,
     "saved": 38,
     "shares": 52,
     "timestamp": "2026-11-16T15:00:03+0000",
     "total_interactions": 255,
-    "views": 30486
+    "views": 30496
    },
    "konu": "Alışkanlık",
    "saat": "18:00",
    "youtube": {
     "averageViewDuration": 17,
-    "averageViewPercentage": 115.56,
+    "averageViewPercentage": 115.65,
     "commentCount": 1,
-    "estimatedMinutesWatched": 1389,
+    "estimatedMinutesWatched": 1390,
     "likeCount": 38,
     "likes": 38,
     "shares": 0,
     "subscribersGained": 5,
-    "viewCount": 8441,
-    "views": 8430
+    "viewCount": 8442,
+    "views": 8437
    }
   },
   "2026-11-16-2230": {
@@ -1184,13 +1184,13 @@
     "averageViewDuration": 15,
     "averageViewPercentage": 103.78,
     "commentCount": 13,
-    "estimatedMinutesWatched": 4216,
+    "estimatedMinutesWatched": 4217,
     "likeCount": 199,
     "likes": 199,
     "shares": 11,
     "subscribersGained": 8,
-    "viewCount": 34293,
-    "views": 34286
+    "viewCount": 34297,
+    "views": 34290
    }
   },
   "2026-11-17-1230": {
@@ -1214,15 +1214,15 @@
    "saat": "12:30",
    "youtube": {
     "averageViewDuration": 14,
-    "averageViewPercentage": 95.91,
+    "averageViewPercentage": 96.13,
     "commentCount": 2,
-    "estimatedMinutesWatched": 202,
+    "estimatedMinutesWatched": 203,
     "likeCount": 13,
     "likes": 13,
     "shares": 0,
     "subscribersGained": 0,
-    "viewCount": 1929,
-    "views": 1923
+    "viewCount": 1930,
+    "views": 1928
    }
   },
   "2026-11-17-1600": {
@@ -1231,15 +1231,15 @@
    "saat": "16:00",
    "youtube": {
     "averageViewDuration": 13,
-    "averageViewPercentage": 86.96,
+    "averageViewPercentage": 87.03,
     "commentCount": 0,
     "estimatedMinutesWatched": 297,
     "likeCount": 39,
     "likes": 39,
     "shares": 0,
     "subscribersGained": 2,
-    "viewCount": 2471,
-    "views": 2466
+    "viewCount": 2472,
+    "views": 2469
    }
   },
   "2026-11-17-1800": {
@@ -1247,31 +1247,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 8151,
-    "ig_reels_video_view_total_time": 24535330,
+    "ig_reels_avg_watch_time": 8154,
+    "ig_reels_video_view_total_time": 24578918,
     "like_count": 29,
     "likes": 29,
     "permalink": "https://www.instagram.com/reel/Df2L2GeH7SD/",
-    "reach": 3006,
+    "reach": 3010,
     "saved": 10,
     "shares": 3,
     "timestamp": "2026-11-17T15:00:04+0000",
     "total_interactions": 43,
-    "views": 3643
+    "views": 3648
    },
    "konu": "İş",
    "saat": "18:00",
    "youtube": {
     "averageViewDuration": 13,
-    "averageViewPercentage": 92.9,
+    "averageViewPercentage": 92.95,
     "commentCount": 0,
     "estimatedMinutesWatched": 524,
     "likeCount": 45,
     "likes": 44,
     "shares": 0,
     "subscribersGained": 1,
-    "viewCount": 3914,
-    "views": 3907
+    "viewCount": 3915,
+    "views": 3911
    }
   },
   "2026-11-17-2230": {
@@ -1282,13 +1282,13 @@
     "averageViewDuration": 17,
     "averageViewPercentage": 114.16999999999999,
     "commentCount": 14,
-    "estimatedMinutesWatched": 4889,
+    "estimatedMinutesWatched": 4891,
     "likeCount": 128,
     "likes": 128,
     "shares": 6,
     "subscribersGained": 5,
-    "viewCount": 36158,
-    "views": 36139
+    "viewCount": 36162,
+    "views": 36154
    }
   },
   "2026-11-18-1230": {
@@ -1296,31 +1296,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 12187,
-    "ig_reels_video_view_total_time": 309377613,
+    "ig_reels_avg_watch_time": 12185,
+    "ig_reels_video_view_total_time": 309442553,
     "like_count": 61,
     "likes": 61,
     "permalink": "https://www.instagram.com/reel/Df4K3ginArX/",
-    "reach": 25725,
+    "reach": 25735,
     "saved": 24,
     "shares": 10,
     "timestamp": "2026-11-18T09:30:02+0000",
     "total_interactions": 97,
-    "views": 38709
+    "views": 38727
    },
    "konu": "Para",
    "saat": "12:30",
    "youtube": {
     "averageViewDuration": 16,
-    "averageViewPercentage": 107.20999999999998,
+    "averageViewPercentage": 107.17000000000002,
     "commentCount": 0,
-    "estimatedMinutesWatched": 407,
+    "estimatedMinutesWatched": 408,
     "likeCount": 42,
     "likes": 42,
     "shares": 0,
     "subscribersGained": 0,
-    "viewCount": 2919,
-    "views": 2914
+    "viewCount": 2922,
+    "views": 2917
    }
   },
   "2026-11-18-1600": {
@@ -1329,15 +1329,15 @@
    "saat": "16:00",
    "youtube": {
     "averageViewDuration": 16,
-    "averageViewPercentage": 111.00000000000001,
+    "averageViewPercentage": 110.98000000000002,
     "commentCount": 0,
-    "estimatedMinutesWatched": 1591,
+    "estimatedMinutesWatched": 1592,
     "likeCount": 127,
     "likes": 127,
     "shares": 9,
     "subscribersGained": 9,
-    "viewCount": 9568,
-    "views": 9559
+    "viewCount": 9569,
+    "views": 9563
    }
   },
   "2026-11-18-1800": {
@@ -1345,17 +1345,17 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 8089,
-    "ig_reels_video_view_total_time": 11252015,
+    "ig_reels_avg_watch_time": 8087,
+    "ig_reels_video_view_total_time": 11258252,
     "like_count": 14,
     "likes": 14,
     "permalink": "https://www.instagram.com/reel/Df4woi2IwqF/",
-    "reach": 1388,
+    "reach": 1390,
     "saved": 0,
     "shares": 1,
     "timestamp": "2026-11-18T15:00:03+0000",
     "total_interactions": 16,
-    "views": 1746
+    "views": 1747
    },
    "konu": "Zihin",
    "saat": "18:00",
@@ -1368,8 +1368,8 @@
     "likes": 62,
     "shares": 0,
     "subscribersGained": 3,
-    "viewCount": 7376,
-    "views": 7369
+    "viewCount": 7377,
+    "views": 7373
    }
   },
   "2026-11-18-2230": {
@@ -1378,15 +1378,15 @@
    "saat": "22:30",
    "youtube": {
     "averageViewDuration": 15,
-    "averageViewPercentage": 101.64,
+    "averageViewPercentage": 101.64999999999999,
     "commentCount": 2,
     "estimatedMinutesWatched": 743,
     "likeCount": 92,
     "likes": 92,
     "shares": 2,
     "subscribersGained": 2,
-    "viewCount": 5332,
-    "views": 5321
+    "viewCount": 5334,
+    "views": 5326
    }
   },
   "2026-11-19-1230": {
@@ -1394,8 +1394,8 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 9643,
-    "ig_reels_video_view_total_time": 18235471,
+    "ig_reels_avg_watch_time": 9640,
+    "ig_reels_video_view_total_time": 18239712,
     "like_count": 10,
     "likes": 10,
     "permalink": "https://www.instagram.com/reel/Df6vq3hinVL/",
@@ -1404,7 +1404,7 @@
     "shares": 0,
     "timestamp": "2026-11-19T09:30:03+0000",
     "total_interactions": 15,
-    "views": 2929
+    "views": 2930
    },
    "konu": "Alışkanlık",
    "saat": "12:30",
@@ -1412,13 +1412,13 @@
     "averageViewDuration": 16,
     "averageViewPercentage": 108.05,
     "commentCount": 2,
-    "estimatedMinutesWatched": 6149,
+    "estimatedMinutesWatched": 6152,
     "likeCount": 341,
     "likes": 341,
     "shares": 4,
     "subscribersGained": 13,
-    "viewCount": 47095,
-    "views": 47065
+    "viewCount": 47105,
+    "views": 47086
    }
   },
   "2026-11-19-1600": {
@@ -1426,16 +1426,16 @@
    "konu": "Aşk",
    "saat": "16:00",
    "youtube": {
-    "averageViewDuration": 15,
-    "averageViewPercentage": 100.02,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 99.99,
     "commentCount": 1,
-    "estimatedMinutesWatched": 547,
+    "estimatedMinutesWatched": 548,
     "likeCount": 76,
     "likes": 76,
     "shares": 0,
     "subscribersGained": 3,
-    "viewCount": 4178,
-    "views": 4170
+    "viewCount": 4179,
+    "views": 4176
    }
   },
   "2026-11-19-1800": {
@@ -1443,8 +1443,8 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 7243,
-    "ig_reels_video_view_total_time": 8605059,
+    "ig_reels_avg_watch_time": 7245,
+    "ig_reels_video_view_total_time": 8614978,
     "like_count": 6,
     "likes": 6,
     "permalink": "https://www.instagram.com/reel/Df7Viz9AlO-/",
@@ -1453,21 +1453,21 @@
     "shares": 4,
     "timestamp": "2026-11-19T15:00:02+0000",
     "total_interactions": 12,
-    "views": 1514
+    "views": 1519
    },
    "konu": "İlişkiler",
    "saat": "18:00",
    "youtube": {
     "averageViewDuration": 15,
-    "averageViewPercentage": 102.34,
+    "averageViewPercentage": 102.36000000000001,
     "commentCount": 2,
-    "estimatedMinutesWatched": 654,
+    "estimatedMinutesWatched": 655,
     "likeCount": 64,
     "likes": 64,
     "shares": 3,
     "subscribersGained": 3,
-    "viewCount": 4746,
-    "views": 4736
+    "viewCount": 4747,
+    "views": 4743
    }
   },
   "2026-11-19-2230": {
@@ -1476,15 +1476,15 @@
    "saat": "22:30",
    "youtube": {
     "averageViewDuration": 14,
-    "averageViewPercentage": 95.38,
+    "averageViewPercentage": 95.39,
     "commentCount": 16,
-    "estimatedMinutesWatched": 4665,
+    "estimatedMinutesWatched": 4667,
     "likeCount": 380,
     "likes": 380,
     "shares": 11,
     "subscribersGained": 11,
-    "viewCount": 40081,
-    "views": 40046
+    "viewCount": 40089,
+    "views": 40062
    }
   },
   "2026-11-20-1230": {
@@ -1492,31 +1492,31 @@
    "instagram": {
     "comments": 2,
     "comments_count": 2,
-    "ig_reels_avg_watch_time": 8782,
-    "ig_reels_video_view_total_time": 94283305,
+    "ig_reels_avg_watch_time": 8784,
+    "ig_reels_video_view_total_time": 94397233,
     "like_count": 97,
     "likes": 97,
     "permalink": "https://www.instagram.com/reel/Df9UeODElOT/",
-    "reach": 10812,
+    "reach": 10824,
     "saved": 47,
     "shares": 36,
     "timestamp": "2026-11-20T09:30:02+0000",
     "total_interactions": 184,
-    "views": 14547
+    "views": 14566
    },
    "konu": "İş",
    "saat": "12:30",
    "youtube": {
     "averageViewDuration": 15,
-    "averageViewPercentage": 102.79,
+    "averageViewPercentage": 102.83,
     "commentCount": 2,
-    "estimatedMinutesWatched": 709,
+    "estimatedMinutesWatched": 710,
     "likeCount": 34,
     "likes": 34,
     "shares": 1,
     "subscribersGained": 1,
-    "viewCount": 5076,
-    "views": 5065
+    "viewCount": 5078,
+    "views": 5072
    }
   },
   "2026-11-20-1600": {
@@ -1525,15 +1525,15 @@
    "saat": "16:00",
    "youtube": {
     "averageViewDuration": 13,
-    "averageViewPercentage": 88.2,
+    "averageViewPercentage": 88.22,
     "commentCount": 1,
-    "estimatedMinutesWatched": 626,
+    "estimatedMinutesWatched": 627,
     "likeCount": 63,
     "likes": 63,
     "shares": 0,
     "subscribersGained": 4,
-    "viewCount": 5199,
-    "views": 5183
+    "viewCount": 5201,
+    "views": 5190
    }
   },
   "2026-11-20-1800": {
@@ -1541,31 +1541,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 8054,
-    "ig_reels_video_view_total_time": 12049430,
+    "ig_reels_avg_watch_time": 8042,
+    "ig_reels_video_view_total_time": 12072537,
     "like_count": 6,
     "likes": 6,
     "permalink": "https://www.instagram.com/reel/Df96OUMGgzD/",
-    "reach": 1499,
+    "reach": 1501,
     "saved": 5,
     "shares": 3,
     "timestamp": "2026-11-20T15:00:02+0000",
     "total_interactions": 16,
-    "views": 1925
+    "views": 1933
    },
    "konu": "Zihin",
    "saat": "18:00",
    "youtube": {
     "averageViewDuration": 17,
-    "averageViewPercentage": 116.72,
+    "averageViewPercentage": 116.73,
     "commentCount": 2,
-    "estimatedMinutesWatched": 1666,
-    "likeCount": 114,
+    "estimatedMinutesWatched": 1667,
+    "likeCount": 113,
     "likes": 114,
     "shares": 6,
     "subscribersGained": 2,
-    "viewCount": 10840,
-    "views": 10825
+    "viewCount": 10846,
+    "views": 10832
    }
   },
   "2026-11-20-2230": {
@@ -1574,15 +1574,15 @@
    "saat": "22:30",
    "youtube": {
     "averageViewDuration": 15,
-    "averageViewPercentage": 104.17,
+    "averageViewPercentage": 104.2,
     "commentCount": 2,
-    "estimatedMinutesWatched": 2474,
+    "estimatedMinutesWatched": 2476,
     "likeCount": 112,
     "likes": 112,
     "shares": 2,
     "subscribersGained": 5,
-    "viewCount": 17753,
-    "views": 17737
+    "viewCount": 17769,
+    "views": 17747
    }
   },
   "2026-11-21-1230": {
@@ -1590,31 +1590,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 7577,
-    "ig_reels_video_view_total_time": 11025637,
+    "ig_reels_avg_watch_time": 7573,
+    "ig_reels_video_view_total_time": 11027637,
     "like_count": 1,
     "likes": 1,
     "permalink": "https://www.instagram.com/reel/Df_5T15HFeg/",
-    "reach": 1462,
+    "reach": 1464,
     "saved": 1,
     "shares": 0,
     "timestamp": "2026-11-21T09:30:03+0000",
     "total_interactions": 3,
-    "views": 1947
+    "views": 1948
    },
    "konu": "Zihin",
    "saat": "12:30",
    "youtube": {
     "averageViewDuration": 14,
-    "averageViewPercentage": 99.31,
+    "averageViewPercentage": 99.29,
     "commentCount": 2,
-    "estimatedMinutesWatched": 797,
+    "estimatedMinutesWatched": 798,
     "likeCount": 43,
     "likes": 43,
     "shares": 1,
     "subscribersGained": 2,
-    "viewCount": 6614,
-    "views": 6604
+    "viewCount": 6615,
+    "views": 6610
    }
   },
   "2026-11-21-1600": {
@@ -1623,15 +1623,15 @@
    "saat": "16:00",
    "youtube": {
     "averageViewDuration": 13,
-    "averageViewPercentage": 90.89,
+    "averageViewPercentage": 90.87,
     "commentCount": 2,
-    "estimatedMinutesWatched": 2244,
+    "estimatedMinutesWatched": 2248,
     "likeCount": 249,
     "likes": 249,
     "shares": 16,
     "subscribersGained": 8,
-    "viewCount": 16392,
-    "views": 16340
+    "viewCount": 16416,
+    "views": 16375
    }
   },
   "2026-11-21-1800": {
@@ -1639,31 +1639,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 6819,
-    "ig_reels_video_view_total_time": 9724417,
+    "ig_reels_avg_watch_time": 6818,
+    "ig_reels_video_view_total_time": 9729525,
     "like_count": 6,
     "likes": 6,
     "permalink": "https://www.instagram.com/reel/DgAfD4enMTq/",
-    "reach": 1380,
+    "reach": 1384,
     "saved": 5,
     "shares": 0,
     "timestamp": "2026-11-21T15:00:03+0000",
     "total_interactions": 12,
-    "views": 1945
+    "views": 1949
    },
    "konu": "Alışkanlık",
    "saat": "18:00",
    "youtube": {
     "averageViewDuration": 15,
-    "averageViewPercentage": 101.05999999999999,
+    "averageViewPercentage": 101.05,
     "commentCount": 5,
-    "estimatedMinutesWatched": 780,
-    "likeCount": 82,
+    "estimatedMinutesWatched": 781,
+    "likeCount": 83,
     "likes": 81,
     "shares": 0,
     "subscribersGained": 2,
-    "viewCount": 6291,
-    "views": 6266
+    "viewCount": 6302,
+    "views": 6278
    }
   },
   "2026-11-21-2230": {
@@ -1674,13 +1674,13 @@
     "averageViewDuration": 16,
     "averageViewPercentage": 108.76999999999998,
     "commentCount": 6,
-    "estimatedMinutesWatched": 2947,
+    "estimatedMinutesWatched": 2948,
     "likeCount": 196,
     "likes": 196,
     "shares": 8,
     "subscribersGained": 6,
-    "viewCount": 21461,
-    "views": 21430
+    "viewCount": 21476,
+    "views": 21443
    }
   },
   "2026-11-22-1230": {
@@ -1704,15 +1704,15 @@
    "saat": "12:30",
    "youtube": {
     "averageViewDuration": 13,
-    "averageViewPercentage": 87.36,
+    "averageViewPercentage": 87.39,
     "commentCount": 0,
-    "estimatedMinutesWatched": 618,
-    "likeCount": 92,
+    "estimatedMinutesWatched": 619,
+    "likeCount": 91,
     "likes": 92,
     "shares": 4,
     "subscribersGained": 3,
-    "viewCount": 4863,
-    "views": 4849
+    "viewCount": 4867,
+    "views": 4856
    }
   },
   "2026-11-22-1600": {
@@ -1723,13 +1723,13 @@
     "averageViewDuration": 19,
     "averageViewPercentage": 132.11,
     "commentCount": 4,
-    "estimatedMinutesWatched": 2075,
+    "estimatedMinutesWatched": 2077,
     "likeCount": 138,
     "likes": 138,
     "shares": 2,
     "subscribersGained": 4,
-    "viewCount": 11402,
-    "views": 11383
+    "viewCount": 11408,
+    "views": 11397
    }
   },
   "2026-11-22-2000": {
@@ -1737,31 +1737,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 7840,
-    "ig_reels_video_view_total_time": 12498214,
+    "ig_reels_avg_watch_time": 7834,
+    "ig_reels_video_view_total_time": 12503689,
     "like_count": 15,
     "likes": 15,
     "permalink": "https://www.instagram.com/reel/DgDRqcADP0r/",
-    "reach": 1595,
+    "reach": 1597,
     "saved": 3,
     "shares": 2,
     "timestamp": "2026-11-22T17:00:02+0000",
     "total_interactions": 21,
-    "views": 2053
+    "views": 2059
    },
    "konu": "İş",
    "saat": "20:00",
    "youtube": {
     "averageViewDuration": 14,
-    "averageViewPercentage": 98.67,
+    "averageViewPercentage": 99.03,
     "commentCount": 3,
-    "estimatedMinutesWatched": 312,
+    "estimatedMinutesWatched": 314,
     "likeCount": 71,
     "likes": 71,
     "shares": 1,
     "subscribersGained": 2,
-    "viewCount": 2386,
-    "views": 2367
+    "viewCount": 2389,
+    "views": 2378
    }
   },
   "2026-11-23-1230": {
@@ -1769,31 +1769,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 10214,
-    "ig_reels_video_view_total_time": 180332220,
-    "like_count": 32,
-    "likes": 32,
+    "ig_reels_avg_watch_time": 10217,
+    "ig_reels_video_view_total_time": 180499670,
+    "like_count": 31,
+    "likes": 31,
     "permalink": "https://www.instagram.com/reel/DgFC2OLlVDW/",
-    "reach": 17414,
+    "reach": 17435,
     "saved": 13,
     "shares": 1,
     "timestamp": "2026-11-23T09:30:03+0000",
-    "total_interactions": 47,
-    "views": 26620
+    "total_interactions": 46,
+    "views": 26640
    },
    "konu": "İlişkiler",
    "saat": "12:30",
    "youtube": {
     "averageViewDuration": 16,
-    "averageViewPercentage": 107.98,
+    "averageViewPercentage": 107.96999999999998,
     "commentCount": 2,
-    "estimatedMinutesWatched": 5715,
+    "estimatedMinutesWatched": 5718,
     "likeCount": 207,
     "likes": 207,
     "shares": 2,
     "subscribersGained": 8,
-    "viewCount": 40928,
-    "views": 40878
+    "viewCount": 40943,
+    "views": 40902
    }
   },
   "2026-11-23-1600": {
@@ -1801,17 +1801,17 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 7269,
-    "ig_reels_video_view_total_time": 9661136,
+    "ig_reels_avg_watch_time": 7264,
+    "ig_reels_video_view_total_time": 9668930,
     "like_count": 18,
     "likes": 18,
     "permalink": "https://www.instagram.com/reel/DgFa4P8jQSE/",
-    "reach": 1341,
+    "reach": 1343,
     "saved": 3,
     "shares": 0,
     "timestamp": "2026-11-23T13:00:03+0000",
     "total_interactions": 22,
-    "views": 1603
+    "views": 1606
    },
    "konu": "İlişkiler",
    "saat": "16:00"
@@ -1821,31 +1821,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 9613,
-    "ig_reels_video_view_total_time": 13324766,
+    "ig_reels_avg_watch_time": 9615,
+    "ig_reels_video_view_total_time": 13384748,
     "like_count": 5,
     "likes": 5,
     "permalink": "https://www.instagram.com/reel/DgF2YGFDuH9/",
-    "reach": 1397,
+    "reach": 1403,
     "saved": 2,
     "shares": 0,
     "timestamp": "2026-11-23T17:00:03+0000",
     "total_interactions": 8,
-    "views": 2130
+    "views": 2141
    },
    "konu": "Para",
    "saat": "20:00",
    "youtube": {
     "averageViewDuration": 16,
-    "averageViewPercentage": 108.26,
+    "averageViewPercentage": 111.11,
     "commentCount": 1,
-    "estimatedMinutesWatched": 178,
+    "estimatedMinutesWatched": 188,
     "likeCount": 17,
-    "likes": 16,
+    "likes": 17,
     "shares": 0,
     "subscribersGained": 1,
-    "viewCount": 1689,
-    "views": 1631
+    "viewCount": 1694,
+    "views": 1681
    }
   },
   "2026-11-24-1230": {
@@ -1853,31 +1853,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 7656,
-    "ig_reels_video_view_total_time": 13498007,
+    "ig_reels_avg_watch_time": 7653,
+    "ig_reels_video_view_total_time": 13500073,
     "like_count": 4,
     "likes": 4,
     "permalink": "https://www.instagram.com/reel/DgHnr9vCpi7/",
-    "reach": 1760,
+    "reach": 1763,
     "saved": 3,
     "shares": 1,
     "timestamp": "2026-11-24T09:30:02+0000",
     "total_interactions": 9,
-    "views": 2301
+    "views": 2303
    },
    "konu": "İş",
    "saat": "12:30",
    "youtube": {
     "averageViewDuration": 13,
-    "averageViewPercentage": 92.23,
+    "averageViewPercentage": 92.55,
     "commentCount": 0,
-    "estimatedMinutesWatched": 260,
+    "estimatedMinutesWatched": 273,
     "likeCount": 27,
-    "likes": 25,
+    "likes": 27,
     "shares": 0,
     "subscribersGained": 0,
-    "viewCount": 2297,
-    "views": 2169
+    "viewCount": 2304,
+    "views": 2287
    }
   },
   "2026-11-24-2000": {
@@ -1885,31 +1885,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 8873,
-    "ig_reels_video_view_total_time": 33496098,
+    "ig_reels_avg_watch_time": 8867,
+    "ig_reels_video_view_total_time": 33661567,
     "like_count": 8,
     "likes": 8,
     "permalink": "https://www.instagram.com/reel/DgIbLMgDd6Z/",
-    "reach": 3803,
+    "reach": 3824,
     "saved": 6,
     "shares": 8,
     "timestamp": "2026-11-24T17:00:04+0000",
     "total_interactions": 23,
-    "views": 4693
+    "views": 4720
    },
    "konu": "İş",
    "saat": "20:00",
    "youtube": {
     "averageViewDuration": 13,
-    "averageViewPercentage": 90.84,
+    "averageViewPercentage": 91.5,
     "commentCount": 1,
-    "estimatedMinutesWatched": 354,
+    "estimatedMinutesWatched": 399,
     "likeCount": 44,
-    "likes": 39,
+    "likes": 42,
     "shares": 0,
-    "subscribersGained": 0,
-    "viewCount": 3149,
-    "views": 2678
+    "subscribersGained": 1,
+    "viewCount": 3168,
+    "views": 2983
    }
   },
   "2026-11-25-1230": {
@@ -1917,31 +1917,31 @@
    "instagram": {
     "comments": 99,
     "comments_count": 99,
-    "ig_reels_avg_watch_time": 12810,
-    "ig_reels_video_view_total_time": 9519911604,
-    "like_count": 17897,
-    "likes": 17897,
+    "ig_reels_avg_watch_time": 12797,
+    "ig_reels_video_view_total_time": 9553414993,
+    "like_count": 17943,
+    "likes": 17943,
     "permalink": "https://www.instagram.com/reel/DgKMdP7jPVs/",
-    "reach": 755494,
-    "saved": 3842,
-    "shares": 17996,
+    "reach": 758966,
+    "saved": 3846,
+    "shares": 18037,
     "timestamp": "2026-11-25T09:30:03+0000",
-    "total_interactions": 40512,
-    "views": 1182976
+    "total_interactions": 40598,
+    "views": 1187897
    },
    "konu": "İlişkiler",
    "saat": "12:30",
    "youtube": {
     "averageViewDuration": 16,
-    "averageViewPercentage": 109.48,
+    "averageViewPercentage": 109.24000000000001,
     "commentCount": 1,
-    "estimatedMinutesWatched": 1900,
-    "likeCount": 145,
-    "likes": 121,
-    "shares": 13,
+    "estimatedMinutesWatched": 2147,
+    "likeCount": 150,
+    "likes": 135,
+    "shares": 15,
     "subscribersGained": 3,
-    "viewCount": 14072,
-    "views": 12192
+    "viewCount": 14155,
+    "views": 13783
    }
   },
   "2026-11-25-1600": {
@@ -1949,17 +1949,17 @@
    "instagram": {
     "comments": 3,
     "comments_count": 3,
-    "ig_reels_avg_watch_time": 9089,
-    "ig_reels_video_view_total_time": 245804710,
-    "like_count": 183,
-    "likes": 183,
+    "ig_reels_avg_watch_time": 9083,
+    "ig_reels_video_view_total_time": 246625334,
+    "like_count": 184,
+    "likes": 184,
     "permalink": "https://www.instagram.com/reel/DgKklDYDSnn/",
-    "reach": 27341,
+    "reach": 27449,
     "saved": 53,
     "shares": 46,
     "timestamp": "2026-11-25T13:00:04+0000",
-    "total_interactions": 288,
-    "views": 39330
+    "total_interactions": 289,
+    "views": 39484
    },
    "konu": "İş",
    "saat": "16:00"
@@ -1969,31 +1969,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 9898,
-    "ig_reels_video_view_total_time": 36546503,
+    "ig_reels_avg_watch_time": 9930,
+    "ig_reels_video_view_total_time": 37079182,
     "like_count": 12,
     "likes": 12,
     "permalink": "https://www.instagram.com/reel/DgK__CagEwS/",
-    "reach": 3678,
+    "reach": 3726,
     "saved": 5,
     "shares": 1,
     "timestamp": "2026-11-25T17:00:02+0000",
     "total_interactions": 19,
-    "views": 5414
+    "views": 5483
    },
    "konu": "Alışkanlık",
    "saat": "20:00",
    "youtube": {
     "averageViewDuration": 18,
-    "averageViewPercentage": 122.18,
+    "averageViewPercentage": 120.65,
     "commentCount": 1,
-    "estimatedMinutesWatched": 2412,
-    "likeCount": 159,
-    "likes": 125,
+    "estimatedMinutesWatched": 3158,
+    "likeCount": 164,
+    "likes": 149,
     "shares": 0,
     "subscribersGained": 4,
-    "viewCount": 22015,
-    "views": 16070
+    "viewCount": 22632,
+    "views": 21212
    }
   },
   "2026-11-26-1230": {
@@ -2001,31 +2001,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 8580,
-    "ig_reels_video_view_total_time": 10957275,
+    "ig_reels_avg_watch_time": 8567,
+    "ig_reels_video_view_total_time": 10992287,
     "like_count": 16,
     "likes": 16,
     "permalink": "https://www.instagram.com/reel/DgMxR7Likn0/",
-    "reach": 1299,
+    "reach": 1303,
     "saved": 4,
     "shares": 1,
     "timestamp": "2026-11-26T09:30:02+0000",
     "total_interactions": 22,
-    "views": 1622
+    "views": 1629
    },
    "konu": "Zihin",
    "saat": "12:30",
    "youtube": {
-    "averageViewDuration": 14,
-    "averageViewPercentage": 99.88,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 113.29,
     "commentCount": 0,
-    "estimatedMinutesWatched": 338,
-    "likeCount": 63,
-    "likes": 34,
+    "estimatedMinutesWatched": 807,
+    "likeCount": 69,
+    "likes": 56,
     "shares": 0,
     "subscribersGained": 2,
-    "viewCount": 5626,
-    "views": 2432
+    "viewCount": 5750,
+    "views": 5119
    }
   },
   "2026-11-26-1600": {
@@ -2033,16 +2033,16 @@
    "konu": "Zihin",
    "saat": "16:00",
    "youtube": {
-    "averageViewDuration": 9,
-    "averageViewPercentage": 66.65,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 84.6,
     "commentCount": 0,
-    "estimatedMinutesWatched": 1,
+    "estimatedMinutesWatched": 2,
     "likeCount": 0,
     "likes": 0,
     "shares": 0,
     "subscribersGained": 0,
-    "viewCount": 28,
-    "views": 10
+    "viewCount": 36,
+    "views": 20
    }
   },
   "2026-11-26-2000": {
@@ -2050,31 +2050,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 6660,
-    "ig_reels_video_view_total_time": 1698432,
+    "ig_reels_avg_watch_time": 6665,
+    "ig_reels_video_view_total_time": 1733132,
     "like_count": 5,
     "likes": 5,
     "permalink": "https://www.instagram.com/reel/DgNk4LsjLpu/",
-    "reach": 250,
+    "reach": 254,
     "saved": 0,
     "shares": 0,
     "timestamp": "2026-11-26T17:00:02+0000",
     "total_interactions": 6,
-    "views": 333
+    "views": 341
    },
    "konu": "İş",
    "saat": "20:00",
    "youtube": {
-    "averageViewDuration": 10,
-    "averageViewPercentage": 72.16,
+    "averageViewDuration": 13,
+    "averageViewPercentage": 89.3,
     "commentCount": 0,
-    "estimatedMinutesWatched": 1,
+    "estimatedMinutesWatched": 5,
     "likeCount": 5,
-    "likes": 2,
+    "likes": 5,
     "shares": 0,
     "subscribersGained": 0,
-    "viewCount": 52,
-    "views": 15
+    "viewCount": 64,
+    "views": 44
    }
   },
   "2026-11-27-1230": {
@@ -2082,24 +2082,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 7114,
-    "ig_reels_video_view_total_time": 1849839,
+    "ig_reels_avg_watch_time": 7059,
+    "ig_reels_video_view_total_time": 1877823,
     "like_count": 3,
     "likes": 3,
     "permalink": "https://www.instagram.com/reel/DgPWDKElYVF/",
-    "reach": 259,
+    "reach": 264,
     "saved": 1,
     "shares": 0,
     "timestamp": "2026-11-27T09:30:02+0000",
     "total_interactions": 5,
-    "views": 360
+    "views": 366
    },
    "konu": "Zihin",
    "saat": "12:30",
    "youtube": {
+    "averageViewDuration": 14,
+    "averageViewPercentage": 99.72,
     "commentCount": 2,
-    "likeCount": 35,
-    "viewCount": 3964
+    "estimatedMinutesWatched": 473,
+    "likeCount": 40,
+    "likes": 31,
+    "shares": 0,
+    "subscribersGained": 2,
+    "viewCount": 4125,
+    "views": 3616
    }
   },
   "2026-11-27-1600": {
@@ -2107,17 +2114,17 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 8415,
-    "ig_reels_video_view_total_time": 9888747,
+    "ig_reels_avg_watch_time": 8428,
+    "ig_reels_video_view_total_time": 10012596,
     "like_count": 1,
     "likes": 1,
     "permalink": "https://www.instagram.com/reel/DgPuFDMAIkO/",
-    "reach": 1159,
+    "reach": 1171,
     "saved": 0,
     "shares": 2,
     "timestamp": "2026-11-27T13:00:02+0000",
     "total_interactions": 4,
-    "views": 1487
+    "views": 1509
    },
    "konu": "Para",
    "saat": "16:00"
@@ -2127,24 +2134,31 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 7235,
-    "ig_reels_video_view_total_time": 8263061,
+    "ig_reels_avg_watch_time": 7234,
+    "ig_reels_video_view_total_time": 8305190,
     "like_count": 5,
     "likes": 5,
     "permalink": "https://www.instagram.com/reel/DgQJmifE_8S/",
-    "reach": 1148,
+    "reach": 1152,
     "saved": 2,
     "shares": 0,
     "timestamp": "2026-11-27T17:00:02+0000",
     "total_interactions": 8,
-    "views": 1426
+    "views": 1435
    },
    "konu": "Zihin",
    "saat": "20:00",
    "youtube": {
+    "averageViewDuration": 11,
+    "averageViewPercentage": 78.93,
     "commentCount": 1,
-    "likeCount": 12,
-    "viewCount": 2045
+    "estimatedMinutesWatched": 168,
+    "likeCount": 11,
+    "likes": 8,
+    "shares": 0,
+    "subscribersGained": 0,
+    "viewCount": 2119,
+    "views": 1442
    }
   },
   "2026-11-28-1230": {
@@ -2153,23 +2167,23 @@
     "comments": 1,
     "comments_count": 1,
     "ig_reels_avg_watch_time": 8228,
-    "ig_reels_video_view_total_time": 9676815,
+    "ig_reels_video_view_total_time": 9734872,
     "like_count": 4,
     "likes": 4,
     "permalink": "https://www.instagram.com/reel/DgR617cFG83/",
-    "reach": 1183,
+    "reach": 1190,
     "saved": 7,
     "shares": 14,
     "timestamp": "2026-11-28T09:30:04+0000",
     "total_interactions": 26,
-    "views": 1698
+    "views": 1708
    },
    "konu": "İş",
    "saat": "12:30",
    "youtube": {
-    "commentCount": 1,
-    "likeCount": 102,
-    "viewCount": 10660
+    "commentCount": 2,
+    "likeCount": 119,
+    "viewCount": 18402
    }
   },
   "2026-11-28-1600": {
@@ -2177,9 +2191,9 @@
    "konu": "Zihin",
    "saat": "16:00",
    "youtube": {
-    "commentCount": 0,
-    "likeCount": 78,
-    "viewCount": 5652
+    "commentCount": 2,
+    "likeCount": 142,
+    "viewCount": 14781
    }
   },
   "2026-11-28-2000": {
@@ -2187,24 +2201,94 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 8776,
-    "ig_reels_video_view_total_time": 4116304,
-    "like_count": 7,
-    "likes": 7,
+    "ig_reels_avg_watch_time": 8986,
+    "ig_reels_video_view_total_time": 10828973,
+    "like_count": 10,
+    "likes": 10,
     "permalink": "https://www.instagram.com/reel/DgSucmMDJAA/",
-    "reach": 476,
-    "saved": 3,
-    "shares": 3,
+    "reach": 1223,
+    "saved": 4,
+    "shares": 11,
     "timestamp": "2026-11-28T17:00:03+0000",
-    "total_interactions": 15,
-    "views": 637
+    "total_interactions": 28,
+    "views": 1686
    },
    "konu": "Aşk",
    "saat": "20:00",
    "youtube": {
-    "commentCount": 1,
-    "likeCount": 20,
-    "viewCount": 1796
+    "commentCount": 2,
+    "likeCount": 68,
+    "viewCount": 11595
+   }
+  },
+  "2026-11-29-1230": {
+   "baslik": "AYNI SU.",
+   "instagram": {
+    "comments": 1,
+    "comments_count": 1,
+    "ig_reels_avg_watch_time": 9389,
+    "ig_reels_video_view_total_time": 2694861,
+    "like_count": 2,
+    "likes": 2,
+    "permalink": "https://www.instagram.com/reel/DgUfoeCjO0T/",
+    "reach": 296,
+    "saved": 1,
+    "shares": 0,
+    "timestamp": "2026-11-29T09:30:02+0000",
+    "total_interactions": 5,
+    "views": 451
+   },
+   "konu": "Alışkanlık",
+   "saat": "12:30",
+   "youtube": {
+    "commentCount": 2,
+    "likeCount": 26,
+    "viewCount": 2958
+   }
+  },
+  "2026-11-29-1600": {
+   "baslik": "AYNI KALP.",
+   "instagram": {
+    "comments": 1,
+    "comments_count": 1,
+    "ig_reels_avg_watch_time": 8385,
+    "ig_reels_video_view_total_time": 2180316,
+    "like_count": 2,
+    "likes": 2,
+    "permalink": "https://www.instagram.com/reel/DgU3quolVW3/",
+    "reach": 261,
+    "saved": 4,
+    "shares": 0,
+    "timestamp": "2026-11-29T13:00:02+0000",
+    "total_interactions": 7,
+    "views": 373
+   },
+   "konu": "Aşk",
+   "saat": "16:00"
+  },
+  "2026-11-29-2000": {
+   "baslik": "AYNI SÖZ.",
+   "instagram": {
+    "comments": 1,
+    "comments_count": 1,
+    "ig_reels_avg_watch_time": 7263,
+    "ig_reels_video_view_total_time": 980599,
+    "like_count": 1,
+    "likes": 1,
+    "permalink": "https://www.instagram.com/reel/DgVTIwdkVbD/",
+    "reach": 139,
+    "saved": 0,
+    "shares": 0,
+    "timestamp": "2026-11-29T17:00:02+0000",
+    "total_interactions": 2,
+    "views": 217
+   },
+   "konu": "Aile",
+   "saat": "20:00",
+   "youtube": {
+    "commentCount": 0,
+    "likeCount": 16,
+    "viewCount": 884
    }
   }
  }
