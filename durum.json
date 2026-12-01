@@ -1049,5 +1049,22 @@
    "yorum_id": "17942415249401453",
    "zaman": "2026-12-01T16:00:07.589493+03:00"
   }
+ },
+ "2026-12-01-2000": {
+  "instagram": {
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/DgacxqECiuw/",
+   "medya_id": "18051429338831580",
+   "muzik": "Shine (Instrumental) – Tony Dark Eyes",
+   "ses_turu": "MUSIC",
+   "yorum_id": "18081891608427795",
+   "zaman": "2026-12-01T20:00:06.478041+03:00"
+  },
+  "youtube": {
+   "durum": "paylasildi",
+   "link": "https://youtube.com/shorts/QDk0fRSioTg",
+   "video_id": "QDk0fRSioTg",
+   "zaman": "2026-12-01T20:00:16.084268+03:00"
+  }
  }
 }
