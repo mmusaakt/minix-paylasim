@@ -1066,5 +1066,22 @@
    "video_id": "QDk0fRSioTg",
    "zaman": "2026-12-01T20:00:16.084268+03:00"
   }
+ },
+ "2026-12-02-1230": {
+  "instagram": {
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/DgcN-ssAeTf/",
+   "medya_id": "17872506420663368",
+   "muzik": "Sunshine (Instrumental) – Aritra Banerjee",
+   "ses_turu": "MUSIC",
+   "yorum_id": "18084212909378454",
+   "zaman": "2026-12-02T12:30:08.992273+03:00"
+  },
+  "youtube": {
+   "durum": "paylasildi",
+   "link": "https://youtube.com/shorts/eOmKKHyQULA",
+   "video_id": "eOmKKHyQULA",
+   "zaman": "2026-12-02T12:30:19.193400+03:00"
+  }
  }
 }
