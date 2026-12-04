@@ -1178,5 +1178,22 @@
    "video_id": "GeT0V6MIpls",
    "zaman": "2026-12-04T16:00:02.211895+03:00"
   }
+ },
+ "2026-12-04-2000": {
+  "instagram": {
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/DgiLDplgv8n/",
+   "medya_id": "18040885274907639",
+   "muzik": "Funky Friday – Danny Peter Wolf",
+   "ses_turu": "MUSIC",
+   "yorum_id": "18149595826594652",
+   "zaman": "2026-12-04T20:00:07.666303+03:00"
+  },
+  "youtube": {
+   "durum": "paylasildi",
+   "link": "https://youtube.com/shorts/zVpH_FKz5jY",
+   "video_id": "zVpH_FKz5jY",
+   "zaman": "2026-12-04T20:00:19.494888+03:00"
+  }
  }
 }
