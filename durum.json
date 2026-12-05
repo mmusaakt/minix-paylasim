@@ -1195,5 +1195,22 @@
    "video_id": "zVpH_FKz5jY",
    "zaman": "2026-12-04T20:00:19.494888+03:00"
   }
+ },
+ "2026-12-05-1230": {
+  "instagram": {
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/Dgj8gGQjBkK/",
+   "medya_id": "18018275039995489",
+   "muzik": "Joy – Otis McDonald",
+   "ses_turu": "MUSIC",
+   "yorum_id": "17923544859245455",
+   "zaman": "2026-12-05T12:30:07.514944+03:00"
+  },
+  "youtube": {
+   "durum": "paylasildi",
+   "link": "https://youtube.com/shorts/V-2jFBDetZA",
+   "video_id": "V-2jFBDetZA",
+   "zaman": "2026-12-05T12:30:16.242226+03:00"
+  }
  }
 }
