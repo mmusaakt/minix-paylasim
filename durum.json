@@ -1237,5 +1237,22 @@
    "video_id": "ioLdIH3X_ZQ",
    "zaman": "2026-12-05T20:00:16.873649+03:00"
   }
+ },
+ "2026-12-06-1230": {
+  "instagram": {
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/DgmhMgZoICQ/",
+   "medya_id": "18028803404867718",
+   "muzik": "Joy Bringer – Ruby Amanfu",
+   "ses_turu": "MUSIC",
+   "yorum_id": "17977027311198633",
+   "zaman": "2026-12-06T12:30:07.042395+03:00"
+  },
+  "youtube": {
+   "durum": "paylasildi",
+   "link": "https://youtube.com/shorts/FDBbOD6QXwc",
+   "video_id": "FDBbOD6QXwc",
+   "zaman": "2026-12-06T12:30:15.086284+03:00"
+  }
  }
 }
