@@ -1313,5 +1313,22 @@
    "video_id": "qGzDhZDD2l4",
    "zaman": "2026-12-07T20:00:23.700670+03:00"
   }
+ },
+ "2026-12-08-1230": {
+  "instagram": {
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/DgrqxchFWcx/",
+   "medya_id": "18016728258004109",
+   "muzik": "Motivational Funk – JB Eckl",
+   "ses_turu": "MUSIC",
+   "yorum_id": "17958500913300540",
+   "zaman": "2026-12-08T12:30:10.411788+03:00"
+  },
+  "youtube": {
+   "durum": "paylasildi",
+   "link": "https://youtube.com/shorts/TYvcALf-bzo",
+   "video_id": "TYvcALf-bzo",
+   "zaman": "2026-12-08T12:30:19.843207+03:00"
+  }
  }
 }
