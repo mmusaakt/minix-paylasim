@@ -1372,5 +1372,22 @@
    "video_id": "RAqVGK7tDI8",
    "zaman": "2026-12-09T12:30:19.198257+03:00"
   }
+ },
+ "2026-12-09-2000": {
+  "instagram": {
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/DgvDE3yiZO7/",
+   "medya_id": "18092558615532525",
+   "muzik": "Funk In The Trunk – Bloom",
+   "ses_turu": "MUSIC",
+   "yorum_id": "17914333461569149",
+   "zaman": "2026-12-09T20:00:12.366182+03:00"
+  },
+  "youtube": {
+   "durum": "paylasildi",
+   "link": "https://youtube.com/shorts/UfUxzXzfePA",
+   "video_id": "UfUxzXzfePA",
+   "zaman": "2026-12-09T20:00:22.143552+03:00"
+  }
  }
 }
