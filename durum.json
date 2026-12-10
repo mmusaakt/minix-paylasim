@@ -1389,5 +1389,22 @@
    "video_id": "UfUxzXzfePA",
    "zaman": "2026-12-09T20:00:22.143552+03:00"
   }
+ },
+ "2026-12-10-1230": {
+  "instagram": {
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/Dgw0XkSyI7a/",
+   "medya_id": "17891339970622592",
+   "muzik": "Funk Skunk – Global Genius",
+   "ses_turu": "MUSIC",
+   "yorum_id": "18136926274774072",
+   "zaman": "2026-12-10T12:30:09.203557+03:00"
+  },
+  "youtube": {
+   "durum": "paylasildi",
+   "link": "https://youtube.com/shorts/MZOkLxBO2gg",
+   "video_id": "MZOkLxBO2gg",
+   "zaman": "2026-12-10T12:30:19.704595+03:00"
+  }
  }
 }
