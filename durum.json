@@ -1661,5 +1661,22 @@
    "video_id": "zXPDgHeUgdA",
    "zaman": "2026-12-17T20:00:20.803819+03:00"
   }
+ },
+ "2026-12-18-1230": {
+  "instagram": {
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/DhFavZLCLLv/",
+   "medya_id": "18170213263495706",
+   "muzik": "Party – Sara Jaramillo",
+   "ses_turu": "MUSIC",
+   "yorum_id": "18185461372437370",
+   "zaman": "2026-12-18T12:30:12.890923+03:00"
+  },
+  "youtube": {
+   "durum": "paylasildi",
+   "link": "https://youtube.com/shorts/xj3E8VrSrlM",
+   "video_id": "xj3E8VrSrlM",
+   "zaman": "2026-12-18T12:30:22.552508+03:00"
+  }
  }
 }
