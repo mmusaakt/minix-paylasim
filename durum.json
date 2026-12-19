@@ -1712,5 +1712,22 @@
    "video_id": "ektnpoX2C0I",
    "zaman": "2026-12-19T12:30:20.272345+03:00"
   }
+ },
+ "2026-12-19-2000": {
+  "instagram": {
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/DhIzBP_hclX/",
+   "medya_id": "17934135399430410",
+   "muzik": "Smile (Instrumental) – Chela Rivas",
+   "ses_turu": "MUSIC",
+   "yorum_id": "18139719625778333",
+   "zaman": "2026-12-19T20:00:09.162392+03:00"
+  },
+  "youtube": {
+   "durum": "paylasildi",
+   "link": "https://youtube.com/shorts/fAGAfBPLwtY",
+   "video_id": "fAGAfBPLwtY",
+   "zaman": "2026-12-19T20:00:18.182195+03:00"
+  }
  }
 }
