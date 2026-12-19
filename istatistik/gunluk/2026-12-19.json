@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T23:35+03:00",
+ "guncelleme": "2026-12-19T23:48+03:00",
  "hesap": {
   "instagram": {
    "followers_count": 243,
@@ -11,7 +11,7 @@
    "ad": "minix",
    "id": "UCWN6goWFgZtKJblrjBxnfpg",
    "toplam_izlenme": 837029,
-   "video_sayisi": 113
+   "video_sayisi": 112
   }
  },
  "instagram_elle": {
@@ -385,7 +385,7 @@
     "shares": 28,
     "timestamp": "2026-11-10T09:54:53+0000",
     "total_interactions": 190,
-    "views": 6788
+    "views": 6789
    },
    "konu": "Zihin",
    "saat": "12:30",
@@ -1282,7 +1282,7 @@
     "shares": 37,
     "timestamp": "2026-11-20T09:30:02+0000",
     "total_interactions": 193,
-    "views": 14915
+    "views": 14918
    },
    "konu": "İş",
    "saat": "12:30",
@@ -1698,16 +1698,16 @@
     "comments": 101,
     "comments_count": 101,
     "ig_reels_avg_watch_time": 12714,
-    "ig_reels_video_view_total_time": 9706632890,
+    "ig_reels_video_view_total_time": 9706892561,
     "like_count": 18080,
     "likes": 18080,
     "permalink": "https://www.instagram.com/reel/DgKMdP7jPVs/",
-    "reach": 774894,
+    "reach": 775282,
     "saved": 3811,
     "shares": 18284,
     "timestamp": "2026-11-25T09:30:03+0000",
     "total_interactions": 40933,
-    "views": 1212670
+    "views": 1212683
    },
    "konu": "İlişkiler",
    "saat": "12:30",
@@ -3154,7 +3154,7 @@
     "like_count": 1,
     "likes": 1,
     "permalink": "https://www.instagram.com/reel/Dg7HjqAtlGd/",
-    "reach": 1014,
+    "reach": 1016,
     "saved": 0,
     "shares": 0,
     "timestamp": "2026-12-14T09:30:03+0000",
@@ -3236,7 +3236,7 @@
     "likes": 14,
     "shares": 0,
     "subscribersGained": 3,
-    "viewCount": 1840,
+    "viewCount": 1838,
     "views": 1757
    }
   },
@@ -3300,7 +3300,7 @@
     "likes": 6,
     "shares": 0,
     "subscribersGained": 0,
-    "viewCount": 2070,
+    "viewCount": 2075,
     "views": 1936
    }
   },
@@ -3364,7 +3364,7 @@
     "likes": 127,
     "shares": 3,
     "subscribersGained": 1,
-    "viewCount": 15860,
+    "viewCount": 15846,
     "views": 6229
    }
   },
@@ -3396,7 +3396,7 @@
     "likes": 9,
     "shares": 0,
     "subscribersGained": 0,
-    "viewCount": 5307,
+    "viewCount": 5347,
     "views": 1614
    }
   },
@@ -3422,7 +3422,7 @@
    "youtube": {
     "commentCount": 0,
     "likeCount": 19,
-    "viewCount": 2482
+    "viewCount": 2472
    }
   },
   "2026-12-18-2000": {
@@ -3446,8 +3446,8 @@
    "saat": "20:00",
    "youtube": {
     "commentCount": 0,
-    "likeCount": 30,
-    "viewCount": 2239
+    "likeCount": 29,
+    "viewCount": 2254
    }
   },
   "2026-12-19-1230": {
@@ -3472,7 +3472,7 @@
    "youtube": {
     "commentCount": 0,
     "likeCount": 4,
-    "viewCount": 1458
+    "viewCount": 1419
    }
   },
   "2026-12-19-2000": {
@@ -3480,12 +3480,12 @@
    "instagram": {
     "comments": 1,
     "comments_count": 1,
-    "ig_reels_avg_watch_time": 8233,
-    "ig_reels_video_view_total_time": 1605489,
+    "ig_reels_avg_watch_time": 8195,
+    "ig_reels_video_view_total_time": 1606294,
     "like_count": 0,
     "likes": 0,
     "permalink": "https://www.instagram.com/reel/DhIzBP_hclX/",
-    "reach": 197,
+    "reach": 198,
     "saved": 0,
     "shares": 0,
     "timestamp": "2026-12-19T17:00:02+0000",
@@ -3496,8 +3496,8 @@
    "saat": "20:00",
    "youtube": {
     "commentCount": 1,
-    "likeCount": 11,
-    "viewCount": 997
+    "likeCount": 9,
+    "viewCount": 1008
    }
   }
  }
