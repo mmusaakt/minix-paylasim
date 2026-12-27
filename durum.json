@@ -1967,5 +1967,22 @@
    "video_id": "WG-Ng5RxjdY",
    "zaman": "2026-12-26T20:00:21.070624+03:00"
   }
+ },
+ "2026-12-27-1230": {
+  "instagram": {
+   "durum": "paylasildi",
+   "link": "https://www.instagram.com/reel/Dhcl4qpS8Kz/",
+   "medya_id": "18134402321481951",
+   "muzik": "Party O'Clock – Lyle Workman",
+   "ses_turu": "MUSIC",
+   "yorum_id": "18139911599493940",
+   "zaman": "2026-12-27T12:30:08.968426+03:00"
+  },
+  "youtube": {
+   "durum": "paylasildi",
+   "link": "https://youtube.com/shorts/VM2JpKSHVs0",
+   "video_id": "VM2JpKSHVs0",
+   "zaman": "2026-12-27T12:30:17.556762+03:00"
+  }
  }
 }
